@@ -1,0 +1,11 @@
+name: CI
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Say hello
+        run: echo "Hello from CI"
+      - name: List the files
+        run: ls -la
